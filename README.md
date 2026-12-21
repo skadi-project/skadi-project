@@ -71,6 +71,7 @@
 | [cheatsheets](https://github.com/skadi-project/cheatsheets) | Шпаргалки по технологиям | Markdown |
 | [arch-install](https://github.com/skadi-project/arch-install) | Руководство по установке Arch Linux с двумя оболочками | Sh |
 | [outbreak](https://github.com/skadi-project/outbreak) | Мод для майнкрафт на зомби апокалипсис | Java |
+| [fnport](https://github.com/skadi-project/fnport-linux) | Порт на linux для подключения к Fortnite | Go |
 
 ---
 
